@@ -1,1 +1,2 @@
-Welcome to the sidecar_proxy_pattern_microservice wiki!
+
+_해당 프로젝트 진행동안 알게된 정보를 기록합니다._
